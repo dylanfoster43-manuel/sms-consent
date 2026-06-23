@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SMS Coordination Consent Information</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+    }
+    h1, h2 { color: #111; }
+    .box {
+      background: #f6f8fa;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 20px 0;
+    }
+    .script {
+      background: #eef6ff;
+      border-left: 4px solid #2f6feb;
+      padding: 16px;
+      margin: 20px 0;
+    }
+    a { color: #0969da; }
+    code {
+      background: #f6f8fa;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>SMS Coordination Service</h1>
+  <p>
+    This page describes the consent process for the personal SMS coordination service
+    operated by <strong>Dylan Foster</strong> using phone number <strong>+1 (980) 447-5719</strong>.
+  </p>
+
+  <h2>Who receives messages</h2>
+  <p>
+    Messages are only sent to personally known contacts of Dylan Foster, including
+    friends, family members, babysitters, contractors, household service providers,
+    and other personal acquaintances who have provided consent.
+  </p>
+
+  <h2>How consent is collected</h2>
+  <p>
+    Consent is collected directly by Dylan Foster in person, by phone, or through an
+    existing direct communication channel such as email, an existing SMS thread, or
+    a messaging app conversation.
+  </p>
+
+  <div class="script">
+    <strong>Consent script used before sending SMS:</strong><br><br>
+    “I'd like to send you text messages from <strong>+1 (980) 447-5719</strong> to coordinate
+    scheduling, appointments, errands, and personal tasks. <strong>Message frequency varies.</strong>
+    <strong>Message and data rates may apply.</strong> Reply <strong>STOP</strong> to opt out or
+    <strong>HELP</strong> for help. You can review the Privacy Policy and Terms and Conditions below.
+    Do you consent to receive these messages?”
+  </div>
+
+  <p>
+    No SMS messages are sent unless the recipient gives an affirmative verbal or written yes.
+    Dylan Foster logs that consent before sending messages.
+  </p>
+
+  <h2>Message types</h2>
+  <ul>
+    <li>Scheduling and rescheduling messages</li>
+    <li>Appointment reminders</li>
+    <li>Errand and task coordination</li>
+    <li>Follow-ups related to personal household coordination</li>
+  </ul>
+
+  <h2>Required disclosures</h2>
+  <div class="box">
+    <ul>
+      <li><strong>Message frequency varies</strong> depending on coordination needs.</li>
+      <li><strong>Message and data rates may apply</strong>.</li>
+      <li>Reply <strong>STOP</strong> to opt out at any time.</li>
+      <li>Reply <strong>HELP</strong> for help.</li>
+      <li>Mobile numbers are not shared with third parties for marketing or promotional purposes.</li>
+    </ul>
+  </div>
+
+  <h2>Legal documents</h2>
+  <ul>
+    <li><a href="https://gist.github.com/dylanfoster43-manuel/82d85ad2b79eeca1edca5677def7d31f">Privacy Policy</a></li>
+    <li><a href="https://gist.github.com/dylanfoster43-manuel/ac5eff552e222113971e869a320e541a">Terms and Conditions</a></li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>
+    Questions may be sent to:
+    <a href="mailto:dylanfoster43@gmail.com">dylanfoster43@gmail.com</a>
+  </p>
+</body>
+</html>
